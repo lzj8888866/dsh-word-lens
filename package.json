@@ -1,0 +1,51 @@
+{
+  "name": "dsh-word-lens",
+  "version": "1.0.0",
+  "description": "词语解释悬浮窗：读 AI 回答时随时解释不懂的词语，按词持久保存 · Floating word explainer for DeepSeek Harness: explain any word from an AI answer and keep it across sessions.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dictionary",
+    "glossary",
+    "word",
+    "explain",
+    "floating-window",
+    "词语解释",
+    "词典"
+  ],
+  "author": "Lun Zhuojie <2925755185@qq.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LZJ8888866/dsh-word-lens.git"
+  },
+  "homepage": "https://github.com/LZJ8888866/dsh-word-lens#readme"
+}

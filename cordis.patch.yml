@@ -1,0 +1,8 @@
+# dsh-word-lens bundle patch: mounts the floating word-lens window into a profile layer.
+#
+# "word-lens" is the row id users override in their profile's cordis.patch.yml
+# to set config such as provider/model. The row name must stay the package name
+# so the DSH loader can resolve it from the profile's node_modules.
+- insert:
+    - id: word-lens
+      name: 'dsh-word-lens'
